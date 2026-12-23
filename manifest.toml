@@ -7,7 +7,7 @@ name = "Emoncms"
 description.en = "Processing, logging and visualising energy, temperature and other environmental data"
 description.fr = "Traitement enregistrement et la visualisation de l'énergie, de la température et d'autres données environnementales"
 
-version = "12.2.6~ynh1"
+version = "12.2.7~ynh1"
 
 maintainers = []
 
@@ -45,14 +45,14 @@ ram.runtime = "50M"
 [resources]
     [resources.sources]
     [resources.sources.main]
-    url = "https://github.com/emoncms/emoncms/archive/refs/tags/12.2.6.tar.gz"
-    sha256 = "5b269a581d002359c857f0c606cdafe353b4c6dc31fa443982bbd7cc115dd2f4"
+    url = "https://github.com/emoncms/emoncms/archive/refs/tags/12.2.7.tar.gz"
+    sha256 = "bf58d6f656d706537aa02e9ecb42cf28c2b2fc705758c3bbd5dcea522c2f8db3"
     autoupdate.strategy = "latest_github_tag"
     autoupdate.asset = "tarball"
 
     [resources.sources.graph]
-    url = "https://github.com/emoncms/emoncms/archive/refs/tags/12.2.6.tar.gz"
-    sha256 = "5b269a581d002359c857f0c606cdafe353b4c6dc31fa443982bbd7cc115dd2f4"
+    url = "https://github.com/emoncms/emoncms/archive/refs/tags/12.2.7.tar.gz"
+    sha256 = "bf58d6f656d706537aa02e9ecb42cf28c2b2fc705758c3bbd5dcea522c2f8db3"
     in_subdir = false
     autoupdate.strategy = "latest_github_tag"
     autoupdate.asset = "tarball"
